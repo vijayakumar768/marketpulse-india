@@ -162,7 +162,29 @@ function calculateRSI(prices, period = 14) {
   const rs = avgGain / avgLoss;
   return 100 - (100 / (1 + rs));
 }
+function calculateEMA(values, period) {
+  const multiplier = 2 / (period + 1);
+  let ema = values[0];
+  const result = [ema];
 
+  for (let i = 1; i < values.length; i++) {
+    ema = (values[i] * multiplier) + (ema * (1 - multiplier));
+    result.push(ema);
+  }
+
+  return result;
+}
+
+function calculateMACD(values) {
+  const ema12 = calculateEMA(values, 12);
+  const ema26 = calculateEMA(values, 26);
+
+  const macdLine = values.map((_, i) => ema12[i] - ema26[i]);
+  const signalLine = calculateEMA(macdLine, 9);
+  const histogram = macdLine.map((v, i) => v - signalLine[i]);
+
+  return { macdLine, signalLine, histogram };
+}
 async function loadChart() {
   const coin = document.getElementById("chartCoin")?.value;
   const days = document.getElementById("chartPeriod")?.value;
