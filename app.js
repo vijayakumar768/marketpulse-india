@@ -226,15 +226,36 @@ const macd = calculateMACD(values);
       type: "line",
       data: {
         labels,
-        datasets: [{
-          label: `${coinNames[coin]} Price (USD)`,
-          data: values,
-          borderColor: "#60a5fa",
-          backgroundColor: "rgba(96,165,250,0.12)",
-          fill: true,
-          pointRadius: 0,
-          borderWidth: 2,
-          tension: 0.15
+        datasets: [
+  {
+    label: `${coinNames[coin]} Price (USD)`,
+    data: values,
+    borderColor: "#60a5fa",
+    backgroundColor: "rgba(96,165,250,0.12)",
+    fill: true,
+    pointRadius: 0,
+    borderWidth: 2,
+    tension: 0.15
+  },
+  {
+    label: "EMA 20",
+    data: ema20,
+    borderColor: "#f59e0b",
+    fill: false,
+    pointRadius: 0,
+    borderWidth: 2,
+    tension: 0.1
+  },
+  {
+    label: "EMA 50",
+    data: ema50,
+    borderColor: "#ef4444",
+    fill: false,
+    pointRadius: 0,
+    borderWidth: 2,
+    tension: 0.1
+  }
+]
         }]
       },
       options: {
