@@ -41,7 +41,37 @@
       <h2>Crypto Intelligence</h2>
       <div id="cryptoList" class="card"></div>
     </section>
+<section id="charts" class="section">
+  <h2>Technical Analysis</h2>
 
+  <div class="card">
+    <label for="chartCoin">Asset</label>
+    <select id="chartCoin">
+      <option value="bitcoin">Bitcoin (BTC)</option>
+      <option value="ethereum">Ethereum (ETH)</option>
+      <option value="solana">Solana (SOL)</option>
+      <option value="binancecoin">BNB</option>
+      <option value="ripple">XRP</option>
+    </select>
+
+    <label for="chartPeriod">Period</label>
+    <select id="chartPeriod">
+      <option value="1">24 Hours</option>
+      <option value="7">7 Days</option>
+      <option value="30">30 Days</option>
+    </select>
+
+    <button onclick="loadChart()">Load Chart</button>
+  </div>
+
+  <div class="card" style="margin-top:15px">
+    <canvas id="priceChart"></canvas>
+  </div>
+
+  <div id="indicatorData" class="card" style="margin-top:15px">
+    Chart indicators will appear here.
+  </div>
+</section>
     <section id="stocks" class="section">
       <h2>Indian Stocks</h2>
       <div class="card">
