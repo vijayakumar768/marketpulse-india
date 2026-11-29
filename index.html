@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MarketPulse India</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:#e5e7eb;font-family:Arial,sans-serif}
+header{padding:20px;background:#111827;border-bottom:1px solid #263244}
+.brand{font-size:23px;font-weight:bold;color:#60a5fa}
+.sub{color:#9ca3af;font-size:13px;margin-top:5px}
+nav{display:flex;gap:8px;padding:12px;overflow:auto;background:#111827}
+nav button{background:#1f2937;color:white;border:0;padding:11px 16px;border-radius:10px;white-space:nowrap}
+nav button.active{background:#2563eb}
+main{padding:15px;max-width:800px;margin:auto}
+h2{font-size:18px;margin-top:24px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#151e30;padding:16px;border-radius:14px;border:1px solid #263244}
+.small{color:#9ca3af;font-size:12px}
+.price{font-size:22px;font-weight:bold;margin:9px 0}
+.green{color:#34d399}
+.red{color:#fb7185}
+.tag{display:inline-block;padding:5px 8px;background:#243349;border-radius:7px;font-size:12px}
+.list{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px solid #263244}
+.section{display:none}
+.section.show{display:block}
+footer{text-align:center;color:#64748b;font-size:12px;padding:30px}
+button{cursor:pointer}
+</style>
+</head>
+<body>
+
+<header>
+<div class="brand">📈 MarketPulse India</div>
+<div class="sub">Crypto • NSE • BSE • Market Intelligence</div>
+</header>
+
+<nav>
+<button class="active" onclick="show('home',this)">Home</button>
+<button onclick="show('crypto',this)">Crypto</button>
+<button onclick="show('stocks',this)">Indian Stocks</button>
+<button onclick="show('watch',this)">Watchlist</button>
+</nav>
+
+<main>
+
+<div id="home" class="section show">
+<h2>Market Overview</h2>
+<div class="grid">
+<div class="card">
+<div class="small">Bitcoin (BTC)</div>
+<div class="price">$—</div>
+<div class="small">Live data coming soon</div>
+</div>
+<div class="card">
+<div class="small">Ethereum (ETH)</div>
+<div class="price">$—</div>
+<div class="small">Live data coming soon</div>
+</div>
+<div class="card">
+<div class="small">NIFTY 50</div>
+<div class="price">—</div>
+<div class="small">Live data coming soon</div>
+</div>
+<div class="card">
+<div class="small">SENSEX</div>
+<div class="price">—</div>
+<div class="small">Live data coming soon</div>
+</div>
+</div>
+
+<h2>Market Radar</h2>
+<div class="card">
+<div class="list"><span>🪙 Crypto markets</span><span class="tag">Track</span></div>
+<div class="list"><span>🇮🇳 Indian markets</span><span class="tag">Track</span></div>
+<div class="list"><span>📰 Market news</span><span class="tag">News</span></div>
+<div class="list"><span>🎯 Trade analysis</span><span class="tag">Analysis</span></div>
+</div>
+
+<h2>Today's Focus</h2>
+<div class="card">
+<p>Market analysis and trading ideas will appear here when data sources are connected.</p>
+<div class="small">No live trading signals yet.</div>
+</div>
+</div>
+
+<div id="crypto" class="section">
+<h2>Crypto Intelligence</h2>
+<div class="card">
+<div class="list"><span>Bitcoin (BTC)</span><span class="tag">Watch</span></div>
+<div class="list"><span>Ethereum (ETH)</span><span class="tag">Watch</span></div>
+<div class="list"><span>Solana (SOL)</span><span class="tag">Watch</span></div>
+<div class="list"><span>BNB</span><span class="tag">Watch</span></div>
+<div class="list"><span>XRP</span><span class="tag">Watch</span></div>
+</div>
+<h2>Crypto Analysis</h2>
+<div class="card">
+<p>🔍 Technical analysis</p>
+<p>📊 Support & resistance</p>
+<p>🎯 Entry & exit planning</p>
+<p>⚠️ Risk management</p>
+<p>📰 Crypto news</p>
+<div class="small">Analysis tools will be activated after data integration.</div>
+</div>
+</div>
+
+<div id="stocks" class="section">
+<h2>Indian Stocks</h2>
+<div class="card">
+<div class="list"><span>Reliance Industries</span><span class="tag">NSE</span></div>
+<div class="list"><span>HDFC Bank</span><span class="tag">NSE</span></div>
+<div class="list"><span>ICICI Bank</span><span class="tag">NSE</span></div>
+<div class="list"><span>TCS</span><span class="tag">NSE</span></div>
+<div class="list"><span>Infosys</span><span class="tag">NSE</span></div>
+<div class="list"><span>Adani Enterprises</span><span class="tag">NSE</span></div>
+</div>
+<h2>Stock Intelligence</h2>
+<div class="card">
+<p>📈 Technical analysis</p>
+<p>📰 NSE/BSE news</p>
+<p>🎯 Trading setups</p>
+<p>🛡️ Stop-loss planning</p>
+<div class="small">Live analysis integration coming soon.</div>
+</div>
+</div>
+
+<div id="watch" class="section">
+<h2>My Watchlist</h2>
+<div class="card">
+<p>⭐ BTC</p>
+<p>⭐ ETH</p>
+<p>⭐ SOL</p>
+<p>⭐ NIFTY 50</p>
+<p>⭐ RELIANCE</p>
+</div>
+<h2>Watchlist Tools</h2>
+<div class="card">
+<p>Watchlist management will be added in the next update.</p>
+</div>
+</div>
+
+</main>
+
+<footer>MarketPulse India • Personal market dashboard</footer>
+
+<script>
+function show(id,btn){
+document.querySelectorAll('.section').forEach(s=>s.classList.remove('show'));
+document.getElementById(id).classList.add('show');
+document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+}
+</script>
+</body>
+</html>
