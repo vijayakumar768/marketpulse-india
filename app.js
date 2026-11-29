@@ -214,6 +214,9 @@ async function loadChart() {
     );
 
     const rsi = calculateRSI(values, 14);
+    const ema20 = calculateEMA(values, 20);
+const ema50 = calculateEMA(values, 50);
+const macd = calculateMACD(values);
     const latest = values[values.length - 1];
     const previous = values[values.length - 2];
 
